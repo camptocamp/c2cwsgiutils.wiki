@@ -28,7 +28,7 @@ Notable parts:
 
 ### development.ini
 
-Almost the same, we just add the [filter configuration](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/development.ini#L34-L35)
+Almost the same as before, we just add the [filter configuration](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/development.ini#L34-L35)
 
 ### production.ini
 
