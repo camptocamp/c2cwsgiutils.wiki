@@ -45,6 +45,10 @@ The logging configuration is moved to `gunicorn.conf.py`, me also add the [filte
 
 ## Other infos
 
+### DBsession
+
+We can use a global object `models.DBSession` as it's done before or having it on the request `request.dbsession` as it's done in the cookie cutter scaffold.
+
 ### Command lines
 Some function for the command lines https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/setup_process.py
 https://github.com/camptocamp/c2cwsgiutils#custom-scripts
