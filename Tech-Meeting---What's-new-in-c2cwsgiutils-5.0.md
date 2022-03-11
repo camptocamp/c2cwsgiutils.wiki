@@ -1,10 +1,44 @@
+## Intro
+
 No more use the Docker image as base image in your project but use the [pypi package with standard extra `c2cwsgiutils[standard]`](https://pypi.org/project/c2cwsgiutils/).
 
 That's imply that you can choose the base image that's you need, (e.g. [osgeo/gdal](https://hub.docker.com/r/osgeo/gdal) :-) )
 
 But that also imply that's you need to update your project configuration files.
 
+But also less magic in the project.
+
+## Configuration
+
 We provide an [example application](https://github.com/camptocamp/c2cwsgiutils/tree/5.0/acceptance_tests/app) (that's tested in the CI)
 
 Then c2cwsgiutils we bust by a Pyramid extension that we use it with the [include me](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/c2cwsgiutils_app/__init__.py#L36).
 
+We choose to use Gunicorn and Paster (for the dev) as it's thinking by the project, for Paster there is no big changes, the main changes got Gunicorn:
+- The application will be provided as a Paster application, no more as a WSGI application.
+- The logging configuration will be managed by Gunicorn.
+
+The than then concerned configuration files are:
+- [development.ini](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/development.ini) (for Paster)
+- [production.ini](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/production.ini) (for Gunicorn)
+- [gunicorn.conf.py](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/gunicorn.conf.py) (for Gunicorn)
+- [Dockerfile](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/Dockerfile)
+
+Notable parts:
+
+### development.ini
+
+Almost the same, we just add the [filter configuration](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/development.ini#L34-L35)
+
+### production.ini
+
+The logging configuration is moved to `gunicorn.conf.py`, me also add the [filter configuration](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/production.ini#L30-L31)
+
+### gunicorn.conf.py
+
+- The [standard log level](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/gunicorn.conf.py#L35-L42) to by able to easily introspect an application
+- The [global config](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/gunicorn.conf.py#L65) (variables in production.ini)
+
+### Dockerfile
+
+- The [gen version](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/Dockerfile#L23)
