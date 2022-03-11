@@ -6,7 +6,7 @@ That's imply that you can choose the base image that's you need, (e.g. [osgeo/gd
 
 But that also imply that's you need to update your project configuration files.
 
-But also less magic in the project.
+But also less magic in the project, should be easier to understand and to integrate in a new project.
 
 ## Configuration
 
@@ -42,6 +42,23 @@ The logging configuration is moved to `gunicorn.conf.py`, me also add the [filte
 ### Dockerfile
 
 - The [gen version](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/Dockerfile#L23)
+
+## Other infos
+
+### Command lines
+Some function for the command lines https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/setup_process.py
+https://github.com/camptocamp/c2cwsgiutils#custom-scripts
+```python
+# Add arguments
+c2cwsgiutils.setup_process.fill_arguments(parser)
+# Bootstrap the application
+env = c2cwsgiutils.setup_process.bootstrap_application_from_options(args)
+settings = env["registry"].settings
+# Just initializing the logging
+loader = pyramid.scripts.common.get_config_loader(args.config_uri)
+loader.setup_logging(parse_vars(args.config_vars) if args.config_vars else None)
+settings = loader.get_settings()
+```
 
 ## Final note
 
