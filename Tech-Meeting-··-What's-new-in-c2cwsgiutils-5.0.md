@@ -43,6 +43,10 @@ The logging configuration is moved to `gunicorn.conf.py`, me also add the [filte
 
 - The [gen version](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/Dockerfile#L23)
 
+## New features
+
+Support of login with GitHub (OAuth, Should be deeper tested)
+
 ## Other infos
 
 ### DBsession
