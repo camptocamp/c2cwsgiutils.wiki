@@ -14,12 +14,12 @@ We provide an [example application](https://github.com/camptocamp/c2cwsgiutils/t
 
 Then c2cwsgiutils will be a Pyramid extension that we use it with the [include me](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/c2cwsgiutils_app/__init__.py#L36).
 
-We choose to use Gunicorn and Paster (for the dev) as it's thinking by the project, for Paster there is no big changes, the main changes got Gunicorn:
-- The application will be provided as a Paster application, no more as a WSGI application.
+We choose to use Gunicorn and Paste (for the dev) as it's thinking by the project, for Paste there is no big changes, the main changes got Gunicorn:
+- The application will be provided as a Paste application, no more as a WSGI application.
 - The logging configuration will be managed by Gunicorn.
 
 The than then concerned configuration files are:
-- [development.ini](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/development.ini) (for Paster)
+- [development.ini](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/development.ini) (for Paste)
 - [production.ini](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/production.ini) (for Gunicorn)
 - [gunicorn.conf.py](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/gunicorn.conf.py) (for Gunicorn)
 - [Dockerfile](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/Dockerfile)
