@@ -36,7 +36,7 @@ The logging configuration is moved to `gunicorn.conf.py`, me also add the [filte
 
 ### gunicorn.conf.py
 
-- The [standard log level](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/gunicorn.conf.py#L35-L42) to by able to easily introspect an application
+- The [standard log level](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/gunicorn.conf.py#L35-L42) to be able to easily introspect an application
 - The [global config](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/gunicorn.conf.py#L65) (variables in production.ini)
 
 ### Dockerfile
