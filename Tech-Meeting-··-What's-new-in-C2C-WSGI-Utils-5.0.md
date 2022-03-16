@@ -1,12 +1,18 @@
-## Intro
+## Goals
 
-No more use the Docker image as base image in your project but use the [pypi package with standard extra `c2cwsgiutils[standard]`](https://pypi.org/project/c2cwsgiutils/).
+No more use the Docker image as base image in your project but use the [pypi package with standard extra `c2cwsgiutils[standard]`](https://pypi.org/project/c2cwsgiutils/) this is to:
+- Be able to choose the base image that's you need, (e.g. [osgeo/gdal](https://hub.docker.com/r/osgeo/gdal) :-) ).
+- To lock the python dependency only at one place.
 
-That's imply that you can choose the base image that's you need, (e.g. [osgeo/gdal](https://hub.docker.com/r/osgeo/gdal) :-) )
+Have less magic in the project, to be easier to understand and to integrate in a new project.
 
-But that also imply that's you need to update your project configuration files.
+Be nearer on what the projects provide around the paste application.
 
-But also less magic in the project, should be easier to understand and to integrate in a new project.
+Better support of tools like `proute`, `pview`, ...
+
+## Implication
+
+You need to update your project configuration files, you will provide the form scratch.
 
 ## Configuration
 
@@ -14,7 +20,7 @@ We provide an [example application](https://github.com/camptocamp/c2cwsgiutils/t
 
 Then c2cwsgiutils will be a Pyramid extension that we use it with the [include me](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/c2cwsgiutils_app/__init__.py#L36).
 
-We choose to use Gunicorn and Paste (for the dev) as it's thinking by the project, for Paste there is no big changes, the main changes got Gunicorn:
+We decide to use Gunicorn and Paste (for the dev) as it's thinking by the project, for Paste there is no big changes, the main changes got Gunicorn:
 - The application will be provided as a Paste application, no more as a WSGI application.
 - The logging configuration will be managed by Gunicorn.
 
@@ -47,7 +53,7 @@ The logging configuration is moved to `gunicorn.conf.py`, me also add the [filte
 
 Support of login with GitHub (OAuth, Should be deeper tested)
 
-## Other infos
+## Other information
 
 ### DBsession
 
