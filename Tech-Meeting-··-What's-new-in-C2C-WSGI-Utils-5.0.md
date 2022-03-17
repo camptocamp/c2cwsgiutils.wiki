@@ -18,7 +18,7 @@ You need to update your project configuration files, you will provide the form s
 
 We provide an [example application](https://github.com/camptocamp/c2cwsgiutils/tree/5.0/acceptance_tests/app) (that's tested in the CI)
 
-Then c2cwsgiutils will be a Pyramid extension that we use it with the [include me](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/c2cwsgiutils_app/__init__.py#L36).
+C2cwsgiutils will be a Pyramid extension that we use it with the [include me](https://github.com/camptocamp/c2cwsgiutils/blob/5.0/acceptance_tests/app/c2cwsgiutils_app/__init__.py#L36).
 
 We decide to use Gunicorn and Paste (for the dev) as it's thinking by the project, for Paste there is no big changes, the main changes got Gunicorn:
 - The application will be provided as a Paste application, no more as a WSGI application.
