@@ -23,6 +23,6 @@ Pacification to create a similar utility package for ASGI/Fast API
   * Logging
   * Authentication
 
-* [broadcast](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/broadcast/__init__.py) 
+* [Broadcast](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/broadcast/__init__.py) 
 * Prometheus integration
 * [Github authentication](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/auth.py) 
