@@ -23,7 +23,7 @@ Uses only configuration with environment variable.
 * Admin interface (/c2c)
   * Healschecks
   * Get versions
-  * Debug Stack strace / HTTP headers
+  * Debug: Thrad stack strace / HTTP headers
   * Server times
   * HTTP error
   * Logging
