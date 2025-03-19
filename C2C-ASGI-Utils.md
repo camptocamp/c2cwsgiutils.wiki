@@ -1,4 +1,10 @@
-Create a similar utility package for ASGI/Fast API 
+Create a similar utility package for ASGI/Fast API.
+
+## Goal
+
+Don't crate a full equivalent of c2cwsgiutils, but concentrate on points that add the most added-values.
+
+Uses only configuration with environment variable.
 
 ## Stack
 
@@ -25,4 +31,8 @@ Create a similar utility package for ASGI/Fast API
 
 * [Broadcast](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/broadcast/__init__.py) 
 * Prometheus integration
-* [Github authentication](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/auth.py) 
+* [GitHub authentication](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/auth.py) 
+
+## Example app
+
+Instantiate full feature + Sentry + SqlAlchemy + Prometheus metrics server.
