@@ -1,11 +1,11 @@
-Pacification to create a similar utility package for ASGI/Fast API 
+Create a similar utility package for ASGI/Fast API 
 
 ## Stack
 
 * [FastAPI](https://github.com/fastapi/fastapi) 
 * [UV Corn](https://www.uvicorn.org/) 
 * [Health checks](https://pypi.org/project/fastapi-healthchecks/) 
-* [Prometheus FastAPI Instrumentator](https://github.com/trallnag/prometheus-fastapi-instrumentator)
+* [Prometheus FastAPI Instrumentator](https://github.com/trallnag/prometheus-fastapi-instrumentator) (possibly only in the example application)
 * [Redis](https://redis.readthedocs.io/en/stable/examples/asyncio_examples.html)
 
 ## Wanted features
