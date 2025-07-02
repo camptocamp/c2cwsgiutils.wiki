@@ -22,16 +22,17 @@ Uses only configuration with environment variable.
 
 * Admin interface (/c2c)
   * Healschecks
-  * Get versions
-  * Debug: Thrad stack strace / HTTP headers
+  * Get versions (V)
+  * Debug: Thrad stack strace
+  * HTTP headers (V)
   * Server times
   * HTTP error
-  * Logging
-  * Authentication
+  * Logging (V)
+  * Authentication (V)
 
-* [Broadcast](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/broadcast/__init__.py) 
-* Prometheus integration
-* [GitHub authentication](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/auth.py) 
+* [Broadcast](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/broadcast/__init__.py) (V)
+* Prometheus integration (V)
+* [GitHub authentication](https://github.com/camptocamp/c2cwsgiutils/blob/master/c2cwsgiutils/auth.py) (V)
 
 ## Example app
 
